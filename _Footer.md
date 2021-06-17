@@ -1,0 +1,1 @@
+Copyright www.ourvisionary.com reselved.
